@@ -20,8 +20,10 @@ This plugin provides a single method to run the tests. Here is an example of cal
 spock.test()
 ```
 
-Finally, you can run a single test using the command-line **test** switch like this:
+Finally, you can run a single test(s) using the command-line **test** switch like this:
 
 ```bash
 $ sb test --test=FooBarTest
+$ sb test --test=FooBarTest --test=YetAnotherFooBarTest
 ```
+
